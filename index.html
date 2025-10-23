@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YONZ STORE OFFICIAL - Layanan Digital</title>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            /* Latar Belakang Biru Gradient Radial untuk Efek Bersinar */
+            background: radial-gradient(circle at center top, #4a90e2 5%, #1e5e8a 80%, #154563 100%);
+            display: flex;
+            justify-content: center;
+            align-items: flex-start; 
+            min-height: 100vh;
+            color: #fff;
+        }
+        .container {
+            width: 90%;
+            max-width: 450px; 
+            margin-top: 20px; 
+            background-color: transparent; 
+            padding: 15px;
+            box-sizing: border-box;
+        }
+
+        /* Pembungkus untuk teks bergerak (marquee) */
+        .header-wrapper {
+            background-color: #0b4e87; 
+            padding: 5px 0;
+            margin-bottom: 25px;
+            overflow: hidden; 
+            white-space: nowrap; 
+            position: relative;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+        }
+        .header {
+            font-size: 1.2em;
+            font-weight: bold;
+            color: #4a90e2; 
+            display: inline-block; 
+            
+            /* Animasi Marquee (Teks Berjalan) */
+            animation: marquee 15s linear infinite; 
+            
+            padding-right: 100%; 
+        }
+
+        /* Gaya untuk centang biru Font Awesome */
+        .verified-badge {
+            margin: 0 5px; 
+            font-size: 1em; 
+            vertical-align: middle; 
+            color: #4a90e2; 
+            text-shadow: none; 
+        }
+
+        /* Keyframes untuk animasi marquee */
+        @keyframes marquee {
+            0% { transform: translateX(100%); } 
+            100% { transform: translateX(-100%); } 
+        }
+
+        /* Gaya Tombol (Semua tombol sekarang adalah link) */
+        .link-button { 
+            display: block;
+            /* Gradasi biru yang mirip dengan contoh */
+            background: linear-gradient(180deg, #4a90e2, #1e5e8a); 
+            color: white;
+            padding: 15px 20px;
+            margin-bottom: 10px; 
+            border-radius: 10px;
+            text-decoration: none;
+            font-size: 1.1em;
+            font-weight: bold;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+            text-align: center;
+            position: relative;
+            overflow: hidden; 
+            width: 100%; 
+            border: none; 
+            cursor: pointer;
+            box-sizing: border-box;
+        }
+        .link-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 10px rgba(0, 0, 0, 0.3);
+        }
+        /* Efek glow pada tombol saat hover */
+        .link-button::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255,255,255,0.2) 0%, rgba(255,255,255,0) 70%);
+            transform: rotate(45deg);
+            opacity: 0;
+            transition: opacity 0.5s ease;
+        }
+        .link-button:hover::before {
+            opacity: 1;
+        }
+        .emoji {
+            margin: 0 5px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        
+        <div class="header-wrapper">
+            <div class="header">
+                <i class="fas fa-badge-check verified-badge"></i> 
+                YONZ STORE OFFICIAL 
+                <i class="fas fa-badge-check verified-badge"></i>
+            </div>
+        </div>
+        
+        <a href="https://wa.me/6285361384443" class="link-button" target="_blank">
+            <span class="emoji">📱</span> WHATSAPP 1
+        </a>
+        
+        <a href="https://wa.me/6281210560845?text=WhatsApp%202" class="link-button" target="_blank">
+            <span class="emoji">📱</span> WHATSAPP 2
+        </a>
+        
+        <a href="https://t.me/Yonzganteng" class="link-button" target="_blank">
+            <span class="emoji">💬</span> TELEGRAM
+        </a>
+        
+        <a href="https://www.tiktok.com/@yonz___cihuy?_t=ZS-904LcWBt2CV&_r=1" class="link-button" target="_blank">
+            <span class="emoji">🎵</span> TIKTOK ADMIN <span class="emoji">🎵</span>
+        </a>
+        
+        <a href="https://suntik-sosmed-yonz-store-official-x.vercel.app/" class="link-button" target="_blank">
+            <span class="emoji">📈</span> SUNTIK SOSMED <span class="emoji">📈</span>
+        </a>
+        
+        <a href="https://payment-yonz-store-official.vercel.app/" class="link-button" target="_blank">
+            <span class="emoji">💳</span> PAYMENT BANK <span class="emoji">💳</span>
+        </a>
+        
+        <a href="https://jasabug-yonz-store-official.vercel.app/" class="link-button" target="_blank">
+            <span class="emoji">😈</span> JASA BUG <span class="emoji">😈</span>
+        </a>
+        
+    </div>
+
+</body>
+</html>
